@@ -1,0 +1,8 @@
+[project]
+name = "star-catch"
+
+[paths]
+game = "game"
+sim = "sim"
+firmware = "firmware"
+assets = "assets"

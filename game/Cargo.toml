@@ -1,0 +1,8 @@
+[package]
+name = "star-catch"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+dotbox-core.workspace = true

@@ -1,0 +1,10 @@
+[package]
+name = "star-catch-sim"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+star-catch.workspace = true
+dotbox-core.workspace = true
+dotbox-sim.workspace = true
